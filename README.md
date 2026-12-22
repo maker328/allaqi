@@ -33,7 +33,7 @@
 
 1. نزّل الملف وفك ضغطه في مكان ثابت، مثل المستندات.
 2. اضغط مرتين على `Allaqi.cmd` ويفتح لك المتصفح. لو طلع تحذير من ويندوز، اضغط «معلومات إضافية» ثم «تشغيل على أي حال»، أو «تشغيل». يطلع لأن البرنامج جديد وغير موقّع. رقم التحقق من الملف (SHA-256) مكتوب في صفحة الإصدار.
-3. اربط حسابك في ChatGPT أو Claude. بدونه تقدر تبحث وتحفظ وتتابع تقديماتك.
+3. اربط حسابك في ChatGPT أو Claude أو Google. بدونه تقدر تبحث وتحفظ وتتابع تقديماتك.
 
 يحتاج ويندوز 10 أو 11 (64 بت). ما فيه نسخة ماك أو جوال للحين.
 
@@ -49,7 +49,7 @@
 
 ## أسئلة
 
-**هل هو مجاني؟** نعم. الكتابة والتقييم بحسابك أنت في ChatGPT أو Claude، وبدونه تقدر تبحث وتحفظ وتتابع.
+**هل هو مجاني؟** نعم. الكتابة والتقييم بحسابك أنت في ChatGPT أو Claude أو Google، وبدونه تقدر تبحث وتحفظ وتتابع.
 
 **ينفع لحديث تخرج أو بدون خبرة؟** نعم. فيه فلتر «بدون خبرة»، ويبني ملفك من الصفر بأسئلة عن دراستك وتدريبك.
 
@@ -61,7 +61,7 @@
 
 ## English
 
-Allaqi is a free Windows app for people looking for work in Saudi Arabia. It collects open jobs from employers' public boards, writes a CV for each one from facts you confirmed, fills the application form, and stops before the send button. Your phone, email, ID number and birth date are encrypted on your computer and are not sent to the AI. It uses your own ChatGPT or Claude account.
+Allaqi is a free Windows app for people looking for work in Saudi Arabia. It collects open jobs from employers' public boards, writes a CV for each one from facts you confirmed, fills the application form, and stops before the send button. Your phone, email, ID number and birth date are encrypted on your computer and are not sent to the AI. It uses your own ChatGPT, Claude or Google account.
 
 ## License
 
